@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis tareas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Lista de tareas</h1>
+      <p>Simple, oscura y con persistencia</p>
+    </header>
+
+    <section class="task-form">
+      <input
+        id="taskInput"
+        type="text"
+        placeholder="Escribe una tarea..."
+        maxlength="120"
+      />
+      <button id="addTaskBtn">Añadir tarea</button>
+    </section>
+
+    <section class="actions">
+      <button id="completeSelectedBtn" disabled>Terminar seleccionadas</button>
+      <button id="deleteSelectedBtn" disabled>Borrar seleccionadas</button>
+    </section>
+
+    <section class="tasks-panel">
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyState" class="empty-state">No hay tareas todavía.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
